@@ -1,0 +1,33 @@
+{
+ "repo": "arai-sarai-data/amakudari-juchu",
+ "title": "天下り先の受注額",
+ "title_en": "Revolving Door and Government Contracts",
+ "short": "天下り先の受注額",
+ "short_en": "Revolving Door and Government Contracts",
+ "tagline": "国の幹部職員を受け入れた会社は、出身の役所からいくら仕事を受けているのか。再就職の届出と、国の落札実績をつなぎました。",
+ "tagline_en": "How much do companies that hired senior ex-officials win in contracts from those officials' former ministries?",
+ "color": "#c92a2a",
+ "hashtags": [
+  "天下り",
+  "政府調達"
+ ],
+ "langs": [
+  "ja",
+  "en"
+ ],
+ "search": {
+  "placeholder": "会社名・府省で検索",
+  "placeholder_en": "Search"
+ },
+ "about": {
+  "what": "内閣人事局が公表する国家公務員（管理職）の再就職届出と、調達ポータルの落札実績オープンデータを、会社名でつなぎます。",
+  "method": "会社ごとに、受け入れた元職員の人数（出身府省別）と、同じ府省からの落札額の合計を出します。会社名は法人の種類（株式会社など）や表記ゆれを整えて照合しています。",
+  "notes": [
+   "再就職したことと受注の間に因果関係があるとは限りません。事実の組み合わせを示すものです。",
+   "個人の氏名は表示しません。",
+   "落札実績は調達ポータルに登録されたものに限られ、随意契約の一部や独立行政法人の契約は含まれない場合があります。",
+   "社名の照合には誤りが残る可能性があります。お気づきの点はご連絡ください。"
+  ]
+ },
+ "contact": "arai-sarai-data@proton.me"
+}
