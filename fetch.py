@@ -45,7 +45,14 @@ def report_files():
     oc.check(len(pages) >= 8, "再就職状況の報告ページが見つかりません(%d)" % len(pages))
     files = []
     for p in pages:
-        for u, text, before in oc.anchors(p, r"\.(xlsx?|pdf)$"):
+        if "●" in p:
+            continue
+        try:
+            an = oc.anchors(p, r"\.(xlsx?|pdf)$")
+        except oc.DataError as e:
+            oc.log("skip page", p, e)
+            continue
+        for u, text, before in an:
             if re.search(r"概要|区分別", text + before[-30:]):
                 continue
             files.append((p, u))
