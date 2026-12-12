@@ -13,7 +13,10 @@
  ],
  "langs": [
   "ja",
-  "en"
+  "en",
+  "zh",
+  "ko",
+  "es"
  ],
  "search": {
   "placeholder": "会社名・府省で検索",
@@ -29,5 +32,14 @@
    "社名の照合には誤りが残る可能性があります。お気づきの点はご連絡ください。"
   ]
  },
- "contact": "arai-sarai-data@proton.me"
+ "contact": "arai-sarai-data@proton.me",
+ "title_zh": "“空降”企业的中标金额",
+ "tagline_zh": "接收中央政府高级官员再就业的企业，从官员原所属部门获得了多少合同？",
+ "short_zh": "“空降”企业的中标金额",
+ "title_ko": "낙하산 재취업 기업의 수주액",
+ "tagline_ko": "국가 고위 공무원을 받아들인 기업은 출신 부처로부터 얼마나 수주했을까.",
+ "short_ko": "낙하산 재취업 기업의 수주액",
+ "title_es": "Puertas giratorias y contratos públicos",
+ "tagline_es": "¿Cuánto ganan en contratos las empresas que contratan a exaltos funcionarios, de los ministerios de donde estos vienen?",
+ "short_es": "Puertas giratorias y contratos públicos"
 }
